@@ -1,0 +1,15 @@
+{
+  "title": "珠宝叠戴体验",
+  "description": "自由搭配戒指、手镯与手链。戴上时会轻响并闪光，点手上的首饰可查看高清佩戴细节。",
+  "category": "互动实验",
+  "tags": [
+    "珠宝试戴",
+    "Canvas",
+    "交互音效"
+  ],
+  "updatedAt": "2026-12-12",
+  "cover": "cover.jpg",
+  "port": 5179,
+  "entry": "src/app.js",
+  "guide": "README.md"
+}
