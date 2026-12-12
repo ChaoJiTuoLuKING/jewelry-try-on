@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>CHAOJITUOLU — 珠宝试戴</title>
+    <script type="module" crossorigin src="./assets/index-B084ta3J.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DzA_zdTo.css">
+  </head>
+  <body>
+    <main id="stage" aria-label="首饰试戴，点按戴上的首饰查看细节">
+      <div id="haze"></div>
+      <div id="photo">
+        <div id="view">
+          <img id="base" alt="在浅色石台上自然舒展的手" draggable="false" />
+          <div id="single" aria-hidden="true"></div>
+          <div id="layers"></div>
+        </div>
+      </div>
+      <div class="tint"></div>
+    </main>
+    <header><div class="logo">CHAOJITUOLU</div></header>
+    <footer>
+      <nav id="dock" aria-label="点击佩戴或摘下"></nav>
+      <button id="clear">
+        <svg viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2.5 7M4 5v6h6" /></svg>全部摘下
+      </button>
+    </footer>
+    <div id="shade"></div>
+    <aside id="panel" aria-label="首饰详情" aria-hidden="true" inert>
+      <div class="bar">
+        <span id="index"></span
+        ><button id="close" aria-label="关闭详情" class="circle">
+          <svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19" /></svg>
+        </button>
+      </div>
+      <div class="bodycopy">
+        <h1 id="en"></h1>
+        <h2 id="cname"></h2>
+        <p id="desc"></p>
+        <dl>
+          <div>
+            <dt>类别</dt>
+            <dd id="type"></dd>
+          </div>
+          <div>
+            <dt>设计</dt>
+            <dd id="finish"></dd>
+          </div>
+        </dl>
+        <div id="variants"></div>
+        <button id="wear"></button>
+        <div class="end">
+          <button id="return">返回搭配</button>
+          <div>
+            <button id="prev" class="circle" aria-label="上一件">
+              <svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7" /></svg></button
+            ><button id="next" class="circle" aria-label="下一件">
+              <svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </aside>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
